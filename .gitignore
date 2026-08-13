@@ -1,0 +1,16 @@
+# OS & System
+.DS_Store
+*.log
+dump.rdb
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# Node
+node_modules/
+build/
+.npm
